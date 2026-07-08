@@ -1,0 +1,6 @@
+.sidebar{
+    border: solid burlywood;
+    width: 20vw;
+    background-color: beige;
+    overflow-y: scroll;
+}
